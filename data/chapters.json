@@ -99,7 +99,21 @@
         "Teaching, selling, working with tourists",
         "Just 2–3 minutes following someone through their routine"
       ],
-      "contributions": [],
+      "contributions": [
+        {
+          "type": "video",
+          "title": "Episode 3: The Kiwi Man",
+          "url": "https://youtu.be/y8UhDiDfWMs",
+          "local_video": "",
+          "alt": "Thumbnail of the film: Episode 3: The Kiwi Man",
+          "credit_label": "an episode of",
+          "made_by": "Yuksam Chautari",
+          "featuring": "Buddha Hang Limboo (Zilla sir), kiwi grower, with Dr Suren Limbu of KCC",
+          "place": "Yuksam",
+          "date": "November 2026",
+          "description": "Zilla sir walks through his kiwi garden, talks about this season's harvest and the fruit products he has begun making, and looks back on his years as a porter, trekking guide and panchayat member. With Dr Suren Limbu he talks soil, grafting, markets and village politics. It ends with a song."
+        }
+      ],
       "cover_image": "cover-people.jpg",
       "cover_alt": "A group of men, including monks and elders in traditional dress, posing together under a green-roofed shelter."
     },
@@ -117,7 +131,21 @@
         "Seasonal work",
         "Caring for animals"
       ],
-      "contributions": [],
+      "contributions": [
+        {
+          "type": "video",
+          "title": "Episode 3: The Kiwi Man",
+          "url": "https://youtu.be/y8UhDiDfWMs",
+          "local_video": "",
+          "alt": "Thumbnail of the film: Episode 3: The Kiwi Man",
+          "credit_label": "an episode of",
+          "made_by": "Yuksam Chautari",
+          "featuring": "Buddha Hang Limboo (Zilla sir), kiwi grower, with Dr Suren Limbu of KCC",
+          "place": "Yuksam",
+          "date": "November 2026",
+          "description": "Zilla sir walks through his kiwi garden, talks about this season's harvest and the fruit products he has begun making, and looks back on his years as a porter, trekking guide and panchayat member. With Dr Suren Limbu he talks soil, grafting, markets and village politics. It ends with a song."
+        }
+      ],
       "cover_image": "cover-land.jpg",
       "cover_alt": "A man in a blue vest crouches on a terraced hillside field, picking leaves, beside a sign for the cultivation of aromatic plants."
     },
